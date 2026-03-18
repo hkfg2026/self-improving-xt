@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Improving XT"
+  short_description: "Capture, score, and promote audited strategy patterns."
+  default_prompt: "Use $self-improving-xt to capture strategy candidates, consolidate patterns, and promote stable self-improvement records under SELF-IMPROVE/."
